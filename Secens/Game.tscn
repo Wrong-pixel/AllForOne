@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://br8wyjwena48t"]
+
+[ext_resource type="Texture2D" uid="uid://dvf4q0cixqirt" path="res://pictures/background/BG_Battle_1.png" id="1_2cudh"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_2cudh")
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.68, 0.68)
+metadata/_edit_lock_ = true
